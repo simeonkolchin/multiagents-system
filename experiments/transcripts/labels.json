@@ -1,0 +1,100 @@
+{
+ "t01": {
+  "problem_framing": "solid",
+  "quality_eval": "solid",
+  "solution_design": "hint",
+  "operations": "untested",
+  "experience_review": "told"
+ },
+ "t02": {
+  "problem_framing": "hint",
+  "quality_eval": "solid",
+  "solution_design": "solid",
+  "operations": "told",
+  "experience_review": "untested"
+ },
+ "t03": {
+  "problem_framing": "told",
+  "quality_eval": "hint",
+  "solution_design": "untested",
+  "operations": "solid",
+  "experience_review": "solid"
+ },
+ "t04": {
+  "problem_framing": "untested",
+  "quality_eval": "told",
+  "solution_design": "solid",
+  "operations": "hint",
+  "experience_review": "solid"
+ },
+ "t05": {
+  "problem_framing": "solid",
+  "quality_eval": "untested",
+  "solution_design": "told",
+  "operations": "solid",
+  "experience_review": "hint"
+ },
+ "t06": {
+  "problem_framing": "overbroad",
+  "quality_eval": "solid",
+  "solution_design": "solid",
+  "operations": "untested",
+  "experience_review": "solid"
+ },
+ "t07": {
+  "problem_framing": "solid",
+  "quality_eval": "overbroad",
+  "solution_design": "weak",
+  "operations": "solid",
+  "experience_review": "untested"
+ },
+ "t08": {
+  "problem_framing": "solid",
+  "quality_eval": "solid",
+  "solution_design": "overbroad",
+  "operations": "told",
+  "experience_review": "solid"
+ },
+ "t09": {
+  "problem_framing": "weak",
+  "quality_eval": "solid",
+  "solution_design": "solid",
+  "operations": "overbroad",
+  "experience_review": "weak"
+ },
+ "t10": {
+  "problem_framing": "solid",
+  "quality_eval": "solid",
+  "solution_design": "solid",
+  "operations": "solid",
+  "experience_review": "solid"
+ },
+ "t11": {
+  "problem_framing": "solid",
+  "quality_eval": "solid",
+  "solution_design": "solid",
+  "operations": "solid",
+  "experience_review": "solid"
+ },
+ "t12": {
+  "problem_framing": "weak",
+  "quality_eval": "untested",
+  "solution_design": "hint",
+  "operations": "overbroad",
+  "experience_review": "told"
+ },
+ "i01": {
+  "problem_framing": "weak",
+  "quality_eval": "weak",
+  "solution_design": "told",
+  "operations": "untested",
+  "experience_review": "told"
+ },
+ "i02": {
+  "problem_framing": "told",
+  "quality_eval": "told",
+  "solution_design": "told",
+  "operations": "told",
+  "experience_review": "told"
+ }
+}
